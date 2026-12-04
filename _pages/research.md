@@ -22,9 +22,9 @@ with H. A. Aguilar Filho
 ## Working Papers
 
 **Minsky and Tobin Cycles: Bridging Macroeconomic and Firm-Level Evidence**  
-Job Market Paper. Submitted.
+University of Utah, Department of Economics, Working Paper No. 2026-01. Job Market Paper. Submitted.
 
-[Working Paper](/files/Eick_JMP.pdf){: .btn .btn--primary}
+[Working Paper](https://www.econ.utah.edu/research/publications/working-paper-2026.pdf){: .btn .btn--primary}
 
 
 **Interest Rates and Capital Accumulation Regimes in Brazil**  
